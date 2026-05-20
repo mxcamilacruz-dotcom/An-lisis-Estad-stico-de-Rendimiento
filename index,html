@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Introducción a la Programación Web</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        header h1 {
+            color: darkblue;
+        }
+        header h4 {
+            font-weight: lighter;
+        }
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #ccc;
+            margin: 10px 0;
+        }
+        .tema {
+            background-color: #e6f0ff;
+            padding: 8px;
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+        .codigo {
+            background-color: #1e1e1e;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+        }
+        .beneficio {
+            background-color: #f0f4ff;
+            padding: 8px;
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+        .imagenes {
+            margin-top: 20px;
+        }
+        .imagenes img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .fila {
+            display: flex;
+            gap: 10px;
+        }
+        .fila img {
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Introducción a la Programación Web</h1>
+    <h4>Una página simple para aprender los conceptos básicos de HTML y CSS con ejemplos prácticos.</h4>
+    <hr>
+</header>
+
+<main>
+    <h2>¿Qué es la programación web?</h2>
+    <h4>La programación web consiste en crear páginas y aplicaciones que se ejecutan en navegadores. 
+        Los pilares son HTML, CSS y JavaScript. Estos lenguajes trabajan juntos para crear sitios atractivos y funcionales.
+    </h4>
+
+    <h3>Temas básicos</h3>
+    <div class="tema"><b>HTML:</b> Etiquetas y estructura.</div>
+    <div class="tema"><b>CSS:</b> Estilos, colores y diseño responsive.</div>
+    <div class="tema"><b>JavaScript:</b> Interactividad y lógica.</div>
+    <div class="tema"><b>Accesibilidad:</b> Hacer sitios inclusivos para todos.</div>
+
+    <h3>Ejemplo de código</h3>
+    <div class="codigo">
+        &lt;h2&gt;Hola mundo&lt;/h2&gt;<br>
+        &lt;style&gt; h2 &#123; color: blue; font-size: 24px; &#125; &lt;/style&gt;
+    </div>
+
+    <h3>Beneficios de aprender programación web</h3>
+    <div class="beneficio">Crear tus propios proyectos y portafolio.</div>
+    <div class="beneficio">Trabajar de forma remota.</div>
+    <div class="beneficio">Desarrollar habilidades creativas y lógicas.</div>
+    <div class="beneficio">Entrar en un mercado laboral en crecimiento.</div>
+
+    <div class="imagenes">
+        <h3>Imágenes relacionadas</h3>
+        <!-- Imagen principal Comp2 -->
+        <img src="Comp2.jpeg" alt="Persona programando HTML">
+        
+        <!-- Dos imágenes en la misma fila -->
+        <div class="fila">
+            <img src="imagen2.jpg" alt="Personas trabajando con laptops">
+            <img src="imagen3.jpg" alt="Escritorio con laptop y código">
+        </div>
+
+        <!-- Imagen adicional Comp1 -->
+        <img src="Comp1.jpeg" alt="Laptop con iconos digitales">
+    </div>
+</main>
+
+</body>
+</html>
